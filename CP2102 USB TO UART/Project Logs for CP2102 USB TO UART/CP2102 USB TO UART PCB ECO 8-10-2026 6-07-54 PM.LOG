@@ -1,0 +1,41 @@
+Add Component: Footprint Not Found FP-C1005-050-0_15-IPC_C
+Add Component: Footprint Not Found FP-CC0402-MFG
+Add Component: Footprint Not Found FP-C0402C105K8PACTU-MFG
+Add Component: Footprint Not Found FP-CC0402-MFG
+Add Component: Footprint Not Found 629004113921
+Add Component: Footprint Not Found 61300511021
+Add Component: Footprint Not Found SLAB-QFN-28-3125x3125TP_N
+Add Pin To Net: Unknown Pin: Pin C1-1
+Add Pin To Net: Unknown Pin: Pin C1-2
+Add Pin To Net: Unknown Pin: Pin C2-1
+Add Pin To Net: Unknown Pin: Pin C2-2
+Add Pin To Net: Unknown Pin: Pin C4-1
+Add Pin To Net: Unknown Pin: Pin C4-2
+Add Pin To Net: Unknown Pin: Pin C5-1
+Add Pin To Net: Unknown Pin: Pin C5-2
+Add Pin To Net: Unknown Pin: Pin J1-1
+Add Pin To Net: Unknown Pin: Pin J1-2
+Add Pin To Net: Unknown Pin: Pin J1-3
+Add Pin To Net: Unknown Pin: Pin J1-4
+Add Pin To Net: Unknown Pin: Pin J1-Shell
+Add Pin To Net: Unknown Pin: Pin P1-1
+Add Pin To Net: Unknown Pin: Pin P1-2
+Add Pin To Net: Unknown Pin: Pin P1-3
+Add Pin To Net: Unknown Pin: Pin P1-4
+Add Pin To Net: Unknown Pin: Pin P1-5
+Add Pin To Net: Unknown Pin: Pin U1-3
+Add Pin To Net: Unknown Pin: Pin U1-4
+Add Pin To Net: Unknown Pin: Pin U1-5
+Add Pin To Net: Unknown Pin: Pin U1-6
+Add Pin To Net: Unknown Pin: Pin U1-7
+Add Pin To Net: Unknown Pin: Pin U1-8
+Add Pin To Net: Unknown Pin: Pin U1-25
+Add Pin To Net: Unknown Pin: Pin U1-26
+Add Pin To Net: Unknown Pin: Pin U1-29
+Add Class Member: Failed to add class member : Component C1 4.7uF
+Add Class Member: Failed to add class member : Component C2 100 nF
+Add Class Member: Failed to add class member : Component C4 1uF
+Add Class Member: Failed to add class member : Component C5 100 nF
+Add Class Member: Failed to add class member : Component J1 629004113921
+Add Class Member: Failed to add class member : Component P1 61300511021
+Add Class Member: Failed to add class member : Component U1 CP2102-GM
